@@ -1,0 +1,307 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0B0F19; 
+    color: #E2E8F0; 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+
+    
+    display: grid;
+    grid-template-areas: 
+        "header  header"
+        "nav     nav"
+        "main    aside"
+        "footer  footer";
+    grid-template-columns: 70% 30%; 
+}
+
+
+
+header {
+    grid-area: header;
+    background-color: #0F172A; 
+    color: white;
+    text-align: left; 
+    padding: 3rem 2rem 2.5rem 2rem;
+    border-bottom: 1px solid #1E293B;
+}
+
+header h1 {
+    font-size: clamp(1.5rem, 4vw, 2.8rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    max-width: 800px;
+    color: #94A3B8;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+
+
+nav {
+    grid-area: nav;
+    background-color: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(8px); 
+    padding: 0.8rem 2rem;
+    border-bottom: 1px solid #1E293B;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 1.5rem;
+}
+
+nav a {
+    display: inline-block;
+    color: #94A3B8;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.3rem 0;
+    font-size: clamp(0.85rem, 2vw, 0.95rem);
+    transition: 0.2s ease;
+    border: none;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+    color: #10B981; 
+    background-color: transparent;
+    border-bottom-color: #10B981;
+}
+
+
+
+main {
+    grid-area: main;
+    padding: 2.5rem 2rem;
+    width: 100%;
+}
+
+
+
+section {
+    margin-bottom: 3.5rem;
+}
+
+section h2 {
+    color: #FFFFFF;
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid #10B981; 
+}
+
+section p {
+    color: #94A3B8;
+    margin-bottom: 1rem;
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
+}
+
+
+main section:first-of-type {
+    background-color: #111827;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #1E293B;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+main section:first-of-type p {
+    color: #CBD5E1;
+}
+
+
+
+figure {
+    margin-top: 1.5rem;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    border: 1px solid #334155;
+    filter: brightness(90%);
+}
+
+figcaption {
+    text-align: left;
+    margin-top: 0.6rem;
+    color: #64748B;
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+
+
+article {
+    background-color: #111827;
+    margin-bottom: 1.25rem;
+    padding: 1.75rem;
+    border-radius: 8px;
+    border: 1px solid #1E293B;
+    box-shadow: none;
+    transition: all 0.2s ease;
+}
+
+article:hover {
+    border-color: #334155;
+    background-color: #1F2937;
+    transform: translateY(-2px);
+}
+
+article h3 {
+    color: #F8FAFC;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+}
+
+
+
+section ul {
+    padding-left: 1.5rem;
+    color: #94A3B8;
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
+}
+
+section ul li {
+    margin-bottom: 0.6rem;
+}
+
+
+
+section nav {
+    background-color: transparent;
+    backdrop-filter: none;
+    padding: 0;
+    margin-top: 1.5rem;
+    border: none;
+    position: static;
+}
+
+section nav a {
+    display: inline-block;
+    background-color: #10B981;
+    color: #0B0F19;
+    font-weight: 600;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    border: 1px solid #10B981;
+    font-size: 0.95rem;
+    transition: 0.2s ease;
+}
+
+section nav a:hover {
+    background-color: transparent;
+    color: #10B981;
+    border-color: #10B981;
+}
+
+
+
+aside {
+    grid-area: aside;
+    background-color: #111827;
+    padding: 2rem 1.25rem;
+    margin: 2.5rem 2rem 0 0;
+    border: 1px solid #1E293B;
+    border-top: 4px solid #10B981; /* Sutil destaque no topo do card */
+    border-left: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    align-self: start;
+}
+
+aside h2 {
+    color: #FFFFFF;
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+aside p {
+    color: #64748B;
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    margin-bottom: 1.25rem;
+}
+
+aside ul {
+    list-style: none; 
+    padding-left: 0;
+}
+
+aside ul li {
+    font-size: clamp(0.8rem, 2vw, 0.95rem);
+    color: #CBD5E1;
+    margin-bottom: 1rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid #1E293B;
+    padding-left: 1rem;
+    position: relative;
+}
+
+aside ul li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+
+aside ul li::before {
+    content: "•";
+    color: #10B981;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+
+
+footer {
+    grid-area: footer;
+    background-color: #0F172A;
+    color: #64748B;
+    text-align: center;
+    padding: 3rem 1rem;
+    width: 100%;
+    font-size: 0.9rem;
+    border-top: 1px solid #1E293B;
+    margin-top: 2rem;
+}
+
+footer p {
+    color: #94A3B8;
+    margin-bottom: 0.5rem;
+}
+
+footer address {
+    color: #64748B;
+    font-style: normal;
+}

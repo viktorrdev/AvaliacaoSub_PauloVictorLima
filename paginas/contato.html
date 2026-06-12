@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Contato</title>
+
+  <link rel="stylesheet" href="../estilos/contato.css">
+  <link rel="icon" href="../midias/favicon/formulario.ico" type="image/x-icon">
+</head>
+
+<body>
+
+  <header>
+    <h1>Fale <span>conosco</span></h1>
+    <p>Preencha o formulário abaixo e entraremos em contato em breve.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Seus dados</h2>
+
+      <form novalidate>
+
+        <fieldset>
+          <legend>Dados pessoais</legend>
+
+          <article>
+            <p>
+              <label for="nome">Nome</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="João Silva"
+                autocomplete="given-name"
+                required
+              >
+            </p>
+
+            <p>
+              <label for="sobrenome">Sobrenome</label>
+              <input
+                type="text"
+                id="sobrenome"
+                name="sobrenome"
+                placeholder="Oliveira"
+                autocomplete="family-name"
+                required
+              >
+            </p>
+          </article>
+
+          <p>
+            <label for="email">E-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="joao@email.com"
+              autocomplete="email"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="telefone">Telefone</label>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              placeholder="(11) 91234-5678"
+              autocomplete="tel"
+            >
+          </p>
+
+          <p>
+            <label for="nascimento">Data de Nascimento</label>
+            <input
+              type="date"
+              id="nascimento"
+              name="nascimento"
+              required
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Assunto</legend>
+
+          <p>
+            <label for="origem">Onde nos conheceu</label>
+            <select id="origem" name="origem" required>
+              <option value="" disabled selected>
+                Selecione uma opção
+              </option>
+              <option value="amigos">Amigos</option>
+              <option value="redes-sociais">Redes sociais</option>
+              <option value="anuncio">Anúncio</option>
+              <option value="outros">Outros</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="mensagem">Mensagem</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              placeholder="Descreva sua solicitação..."
+              required
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <nav>
+          <button type="reset">Limpar</button>
+          <button type="submit">Enviar mensagem →</button>
+          <a href="../index.html">← Voltar para a página inicial</a>
+        </nav>
+
+      </form>
+    </section>
+
+    <aside aria-hidden="true" aria-live="polite">
+
+      <h2>Confirmação dos Dados</h2>
+
+      <table>
+        <caption>Dados inseridos pelo usuário</caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Campo</th>
+            <th scope="col">Valor</th>
+          </tr>
+        </thead>
+
+        <tbody id="resultado-corpo">
+          </tbody>
+      </table>
+
+    </aside>
+
+  </main>
+
+  <footer>
+    <p>Nenhum dado é transmitido — apenas exibido nesta página.</p>
+  </footer>
+  <script src="../script/formulario.js"></script>
+</body>
+</html>
